@@ -25,3 +25,19 @@ O portal do Azure geralmente é a melhor interface para realizar tarefas únicas
 
 Em geral, o portal não permite automatizar tarefas repetitivas. Por exemplo, para configurar várias VMs, você precisaria criá-las uma de cada vez. 
 Esse processo pode tornar a abordagem do portal menos ideal para tarefas complexas que envolvem repetição. Para esses tipos de tarefas, o Azure PowerShell e a CLI do Azure podem ser úteis.
+
+## 2-) POWERSHELL DO AZURE
+O Azure PowerShell permite se conectar à assinatura do Azure e gerenciar recursos.
+
+Por exemplo, o Azure PowerShell oferece o comando New-AzVM, que cria uma máquina virtual em sua assinatura do Azure. Para usá-lo, inicie o PowerShell e instale o módulo do Azure PowerShell caso ainda não tenha sido instalado. Em seguida, entre em sua conta do Azure usando o comando Connect-AzAccount e emita um comando como:
+
+New-AzVM 
+    -ResourceGroupName "MyResourceGroup" 
+    -Name "TestVm" 
+    -Image "UbuntuLTS" 
+    ...
+
+
+
+
+
