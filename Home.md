@@ -1,1 +1,0 @@
-Você pode configurar e gerenciar o Azure usando uma ampla gama de ferramentas e plataformas. Existem ferramentas disponíveis para a linha de comando, SDKs (Software Development Kits) específicos a uma linguagem, ferramentas para desenvolvedores, ferramentas para a migração e muitas outras.
