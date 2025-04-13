@@ -65,6 +65,29 @@ Depois de instalado, você pode executar muitas tarefas comuns do Azure, como:
 * Use o Azure Cloud Shell para executar scripts salvos ou executar tarefas administrativas.
 
 
+## 1. Navegar no portal
+
+Com uma conta do Azure, você pode entrar no portal do Azure. O portal é um site de administração baseado na Web que permite 
+interagir com os serviços do Azure e os recursos que você criou. Quase tudo o que você faz com o Azure pode ser feito por meio 
+dessa interface da Web.
+
+## 1.1 Layout do portal do Azure
+Quando você entra pela primeira vez no portal do Microsoft Azure, a página padrão é a Página Inicial.
+
+![image](https://github.com/user-attachments/assets/4443970d-7502-48a4-8251-37e07108205b)
+
+Você pode alterar sua exibição padrão para o Dashboard personalizável nas configurações do portal. Você aprenderá mais sobre 
+dashboards mais adiante neste módulo.
+
+## Menu do portal.
+
+Na barra lateral esquerda do portal se encontra o menu do portal, que lista diferentes serviços e tipos de recursos do Azure.
+
+O Azure tem muito mais serviços do que os mostrados neste menu. Os serviços listados aqui são os que estão em seus Favoritos.
+
+É possível personalizar seus Favoritos com os tipos de recursos específicos que você tende a criar ou administrar com mais frequência.
+
+
 
 
 
