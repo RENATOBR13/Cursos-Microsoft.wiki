@@ -31,11 +31,10 @@ O Azure PowerShell permite se conectar à assinatura do Azure e gerenciar recurs
 
 Por exemplo, o Azure PowerShell oferece o comando New-AzVM, que cria uma máquina virtual em sua assinatura do Azure. Para usá-lo, inicie o PowerShell e instale o módulo do Azure PowerShell caso ainda não tenha sido instalado. Em seguida, entre em sua conta do Azure usando o comando Connect-AzAccount e emita um comando como:
 
-New-AzVM 
-    -ResourceGroupName "MyResourceGroup" 
-    -Name "TestVm" 
-    -Image "UbuntuLTS" 
-    ...
+![image](https://github.com/user-attachments/assets/cbdc6831-e2b1-4022-82fb-fb902a0dafa6)
+
+
+
 
 
 
