@@ -21,6 +21,8 @@ O [portal do Azure](https://portal.azure.com/) é um site público que você pod
 sua conta do Azure, você pode criar, gerenciar e monitorar os serviços e recursos do Azure. No portal do Azure, você pode usar a pesquisa para
 encontrar diferentes tipos de serviços e acessar links para obter ajuda em um tópico. O portal do Azure também orienta você em tarefas administrativas complexas usando assistentes e dicas de ferramentas.
 
+![image](https://github.com/user-attachments/assets/0037650a-eafc-4a14-b761-02180100d6f2)
+
 O portal do Azure geralmente é a melhor interface para realizar tarefas únicas ou verificar opções de configuração em detalhes.
 
 Em geral, o portal não permite automatizar tarefas repetitivas. Por exemplo, para configurar várias VMs, você precisaria criá-las uma de cada vez. 
@@ -32,6 +34,37 @@ O Azure PowerShell permite se conectar à assinatura do Azure e gerenciar recurs
 Por exemplo, o Azure PowerShell oferece o comando New-AzVM, que cria uma máquina virtual em sua assinatura do Azure. Para usá-lo, inicie o PowerShell e instale o módulo do Azure PowerShell caso ainda não tenha sido instalado. Em seguida, entre em sua conta do Azure usando o comando Connect-AzAccount e emita um comando como:
 
 ![image](https://github.com/user-attachments/assets/cbdc6831-e2b1-4022-82fb-fb902a0dafa6)
+
+## 3-) CLI DO AZURA
+A CLI do Azure é um programa de linha de comando que se conecta ao Azure e executa comandos administrativos em recursos do Azure. 
+A CLI do Azure pode ser executada no Windows, Linux ou macOS.
+
+Por exemplo, para criar uma VM, abra uma janela do prompt de comando e instale a CLI do Azure se ainda não tiver sido instalada. Em seguida, entre no Azure usando o comando az login e emita um comando como:
+
+![image](https://github.com/user-attachments/assets/f2672884-b44a-4931-b810-e5e484a05533)
+
+## 4-) AZURE CLOUD SHELL
+O [Azure Cloud Shell](https://shell.azure.com/) é um shell interativo, autenticado e acessível pelo navegador para o gerenciamento de recursos do Azure usando ferramentas de script como a CLI do Azure ou o Azure PowerShell. O Cloud Shell também tem muitas outras ferramentas de desenvolvedor disponíveis, como editores de texto, ferramentas de controle do código-fonte, bancos de dados e muito mais.
+
+![image](https://github.com/user-attachments/assets/0dac0d8f-47ca-4e41-ab3b-3a2bb2d4fa84)
+
+Você pode acessar a Azure Cloud Shell de dentro do portal do Azure ou acessando https://shell.azure.com/.
+
+## 5-) APLICATIVO MÓVEL DO AZURE.
+
+O [aplicativo móvel do Microsoft Azure](https://aka.ms/azuremobileapp/) permite que você acesse, gerencie e monitore todas as suas contas e seus recursos do Azure em seu telefone Android ou tablet iOS ou Android.
+
+Depois de instalado, você pode executar muitas tarefas comuns do Azure, como:
+
+* Verifique o status atual e as métricas críticas de seus serviços.
+* Mantenha-se informado com notificações e alertas sobre problemas de integridade importantes.
+* Examine os alertas mais recentes do Azure.
+* Inicie, interrompa e reinicie máquinas virtuais ou aplicativos Web.
+* Conecte-se às suas máquinas virtuais.
+* Gerenciar permissões com controle de acesso baseado em função (RBAC).
+* Use o Azure Cloud Shell para executar scripts salvos ou executar tarefas administrativas.
+
+
 
 
 
