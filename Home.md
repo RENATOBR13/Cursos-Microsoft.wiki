@@ -1,5 +1,4 @@
-**_`OPÇOES DE GERENCIAMENTO DO AZURE`_**
-
+# OPÇOES DE GERENCIAMENTO DO AZURE
 
 Você pode configurar e gerenciar o Azure usando uma ampla gama de ferramentas e plataformas. 
 Existem ferramentas disponíveis para a linha de comando, SDKs (Software Development Kits) 
@@ -16,3 +15,13 @@ muitas outras.
 de maneira programática.
 
 Ao começar a usar o Azure, você usará o portal do Azure na maioria das vezes.
+
+## 1-) PORTAL DO AZURE
+O [portal do Azure](https://portal.azure.com/) é um site público que você pode acessar com qualquer navegador da Web. Depois de entrar com 
+sua conta do Azure, você pode criar, gerenciar e monitorar os serviços e recursos do Azure. No portal do Azure, você pode usar a pesquisa para
+encontrar diferentes tipos de serviços e acessar links para obter ajuda em um tópico. O portal do Azure também orienta você em tarefas administrativas complexas usando assistentes e dicas de ferramentas.
+
+O portal do Azure geralmente é a melhor interface para realizar tarefas únicas ou verificar opções de configuração em detalhes.
+
+Em geral, o portal não permite automatizar tarefas repetitivas. Por exemplo, para configurar várias VMs, você precisaria criá-las uma de cada vez. 
+Esse processo pode tornar a abordagem do portal menos ideal para tarefas complexas que envolvem repetição. Para esses tipos de tarefas, o Azure PowerShell e a CLI do Azure podem ser úteis.
