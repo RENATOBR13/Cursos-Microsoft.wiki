@@ -1,9 +1,8 @@
-OPÇOES DE GERENCIAMENTODO AZURE.
-***
+**_`OPÇOES DE GERENCIAMENTO DO AZURE`_**
 
 
 Você pode configurar e gerenciar o Azure usando uma ampla gama de ferramentas e plataformas. Existem ferramentas disponíveis para a linha de comando, SDKs (Software Development Kits) específicos a uma linguagem, ferramentas para desenvolvedores, ferramentas para a migração e muitas outras.
-
+````
 As ferramentas normalmente usadas para a interação e para o gerenciamento diário incluem:
 
 Portal do Azure para interagir com o Azure por meio de uma Interface gráfica do usuário
