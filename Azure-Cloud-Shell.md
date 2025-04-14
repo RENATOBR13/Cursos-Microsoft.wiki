@@ -34,6 +34,23 @@ Você tem algumas opções diferentes para acessar o Azure Cloud Shell:
 
 ![image](https://github.com/user-attachments/assets/e34a293c-dfc2-4736-b28f-a1d85ffa985b)
 
+* No portal do Azure
+
+![image](https://github.com/user-attachments/assets/028cb7b0-d723-4592-973b-c8dc60fdce43)
+
+* Em snippets de código ao acessar Microsoft Learn:
+
+![image](https://github.com/user-attachments/assets/17bc1785-4778-445f-a715-ef9ae44098ba)
+
+Quando você abre uma sessão do _**Cloud Shell**_, um host temporário é alocado para sua sessão. Essa VM é pré-configurada com as versões mais recentes do PowerShell e do Bash. Em seguida, você pode selecionar a experiência de linha de comando que deseja usar:
+
+![image](https://github.com/user-attachments/assets/0d8277e6-3be4-4003-8329-d757fc69e5cd)
+
+Depois de selecionar a experiência de shell que deseja usar, você pode começar a gerenciar seus recursos do Azure:
+
+![image](https://github.com/user-attachments/assets/12c0f126-69d1-429f-a7ca-a3a53eff4cc4)
+
+As sessões do Cloud Shell terminam após 20 minutos de inatividade. Quando uma sessão termina, os arquivos no CloudDrive são persistentes, mas você precisará iniciar uma nova sessão para acessar o ambiente do Cloud Shell.
 
 
 
