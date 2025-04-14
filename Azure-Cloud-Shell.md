@@ -52,6 +52,72 @@ Depois de selecionar a experiência de shell que deseja usar, você pode começa
 
 As sessões do Cloud Shell terminam após 20 minutos de inatividade. Quando uma sessão termina, os arquivos no CloudDrive são persistentes, mas você precisará iniciar uma nova sessão para acessar o ambiente do Cloud Shell.
 
+# Acessar seus próprios scripts e arquivos
+
+Ao usar Cloud Shell, talvez você também precise executar scripts ou usar arquivos para ações diferentes. Você pode persistir arquivos no Cloud Shell usando o Azure CloudDrive:
+
+![image](https://github.com/user-attachments/assets/859c3f1c-fda3-40e9-9871-b0947b8b54d9)
+
+Depois de carregar arquivos, você pode interagir com eles como faria em uma sessão regular do PowerShell ou do Bash:
+
+![image](https://github.com/user-attachments/assets/b16222e8-ed13-4c75-9e2e-a0dadce3f3a8)
+
+Agora que o seu arquivo reside no CloudDrive, você pode fechar a sessão e abrir outra em um dispositivo diferente e ainda acessar o mesmo arquivo. O Cloud Shell também permite mapear um Compartilhamento de Arquivos de Armazenamento do Microsoft Azure que está vinculado a uma região específica. O acesso a um compartilhamento de arquivos do Azure permite que você trabalhe com o conteúdo desse compartilhamento por meio do Cloud Shell.
+
+Se você precisar editar scripts hospedados no CloudDrive ou no Compartilhamento de Arquivos, poderá usar o editor do Cloud Shell. Selecione o ícone colchetes no navegador e abra o arquivo que você deseja editar ou use o comando {} e especifique _**code**_ o nome do arquivo; por exemplo:
+
+![image](https://github.com/user-attachments/assets/c3855446-5451-435d-85a7-dc89bc30adc4)
+
+# Ferramentas do Cloud Shell
+
+Se você precisar gerenciar recursos (como contêineres do Docker ou Clusters Kubernetes) ou quiser usar ferramentas de terceiros (como Ansible e Terraform) no Cloud Shell, a sessão do Cloud Shell vem com esses complementos já pré-configurados.
+
+Aqui está uma lista de todos os complementos disponíveis para você em uma sessão do Cloud Shell:
+
+![image](https://github.com/user-attachments/assets/9db3c96f-6c32-4093-853c-c1dff8d40774)
+![image](https://github.com/user-attachments/assets/c65bef4a-974c-4d0b-a12a-cae7dea46725)
+
+# Quando você deve usar o Azure Cloud Shell?
+
+Como administrador de TI da Contoso Corporation, você precisa de alternativas para interagir com os recursos do Azure da linha de comando, 
+mesmo quando não estiver usando seu dispositivo administrativo padrão.
+
+Você pode usar o Azure Cloud Shell para:
+
+* Abrir uma sessão de linha de comando segura em qualquer dispositivo baseado em navegador.
+* Interagir com recursos do Azure sem a necessidade de instalar plug-ins ou complementos em seu dispositivo.
+* Persistir arquivos entre sessões para uso posterior.
+* Usar o Bash ou o PowerShell, o que preferir para gerenciar recursos do Azure.
+* Editar arquivos, como scripts, por meio do editor Cloud Shell.
+
+Você não deve usar o Azure Cloud Shell se:
+
+* Você pretende deixar uma sessão aberta por mais de 20 minutos para scripts ou atividades de execução prolongada. Nesses casos, sua sessão será 
+  desconectada sem aviso e o estado atual será perdido.
+* Você precisa de permissões de administrador, como o acesso sudo, dentro da CLI do Azure ou do ambiente do PowerShell.
+* Você precisa instalar ferramentas que não têm suporte no ambiente de Cloud Shell limitado, mas, em vez disso, exigir um ambiente, como uma VM 
+  personalizada ou um contêiner.
+* Você precisa de armazenamento de regiões diferentes. Talvez seja necessário fazer backup e sincronizar esse conteúdo, pois apenas uma região pode ter o 
+  armazenamento alocado para o Azure Cloud Shell.
+* Você precisa abrir várias sessões ao mesmo tempo. O Azure Cloud Shell permite apenas uma instância no momento e não é adequado para trabalho simultâneo 
+  em várias assinaturas ou locatários.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
