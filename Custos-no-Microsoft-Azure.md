@@ -33,6 +33,9 @@ Com uma conta de armazenamento, você especifica um tipo como blob, um nível de
 
 Com uma VM (máquina virtual), talvez seja necessário considerar o licenciamento para o sistema operacional ou outro software, o processador e o número de núcleos para a VM, o armazenamento anexado e o adaptador de rede. Assim como acontece com o armazenamento, o provisionamento da mesma máquina virtual em regiões diferentes pode resultar em custos diferentes.
 
+![image](https://github.com/user-attachments/assets/b6b57afc-b56d-4221-b164-63583f107d7a)
+
+
 
 
 
